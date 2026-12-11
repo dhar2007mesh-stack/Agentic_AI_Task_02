@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,allow read,allow read,PASS,First practice-data record
+T02,Missing input,invalid input,invalid input,PASS,requested_action is empty
+T03,Constraint violation,deny,deny,PASS,Unsupported action was blocked
